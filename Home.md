@@ -1,1 +1,3 @@
-Welcome to the lightwallet wiki!
+Welcome to the Metaverse lightwallet wiki.
+
+***
