@@ -1,0 +1,6 @@
+ 1. If you have a Metaverse Wallet account and wish to log in to the web wallet, please click "import from backup words", to enter the private key import page;
+2. Please set a login password for your web wallet and confirm it, then click “Next”;
+3. The wallet will automatically generate a private key .json file. Please save this file. This will help you login to the web wallet quickly.
+4. Please click "Open wallet from file", check "choose a file" in the page that pops up, upload your .json private key file and enter the wallet password you just set. You should successfully log into your wallet;
+5. We recommend that you click “Logout” at the top right corner to exit from your account each time you finish using the wallet. On your next login, you may directly import your .json private key file.
+6. Please do notice that any 24 mnemonic words could generate a json file and bring you into the wallet. If the addresses in your wallet are unmatched with your original one, it means you put the wrong mnemonic words.
