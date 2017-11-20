@@ -1,4 +1,4 @@
-1. In your wallet homepage, click on “Send”:
+Click on the send button on the account page
 ![](https://nyc3.digitaloceanspaces.com/metaverse/lightwallet/howto/screenshots/send_buttons.png)
 * Recipient address: fill in the recipient address
 * Amount: put the amount you would like to send, please do aware that the address has enough amount you have.
