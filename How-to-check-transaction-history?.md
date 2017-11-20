@@ -1,0 +1,2 @@
+Click on “history” and enter to history page. Please wait few seconds to make it loading on this page when the transaction just finished.
+![](https://nyc3.digitaloceanspaces.com/metaverse/lightwallet/howto/screenshots/history.png)
