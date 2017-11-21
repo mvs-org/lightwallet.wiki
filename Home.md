@@ -1,4 +1,9 @@
+<p align="center">
+  <a href="https://mvs.org/">
+    <img src="https://mvs.org/images/metaverselogo.png" alt="">
+  </a>
 Welcome to the Metaverse lightwallet wiki.
+</p>
 
 ***
 
